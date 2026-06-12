@@ -1,0 +1,1542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Tecnologia e Sustentabilidade</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#conteudos">Conteúdos</a></li>
+                <li><a href="#sobre-nos">Sobre o Projeto</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h1>Agrinho 2026</h1>
+            <h2>Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente</h2>
+            <p>
+                Bem-vindo ao portal de inovação! Aqui, estudantes do Ensino Médio da área de Programação 
+                exploram como as linhas de código podem transformar a realidade. A tecnologia e a programação 
+                são as ferramentas fundamentais para construir soluções inovadoras, otimizar recursos e 
+                garantir a qualidade de vida da população, unindo a força da produção agrícola à preservação 
+                do meio ambiente.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="conteudos">
+            <h2>Nossos Eixos de Inovação</h2>
+            
+            <article>
+                <h3>Programação e Inovação</h3>
+                <p>
+                    A programação vai muito além de criar softwares; ela é a chave para resolver problemas complexos do cotidiano. 
+                    Através do desenvolvimento de algoritmos inteligentes, aplicativos e sistemas embarcados, programadores conseguem 
+                    analisar cenários reais, automatizar tarefas repetitivas e criar ferramentas que geram impacto social e ambiental positivo.
+                </p>
+            </article>
+
+            <article>
+                <h3>Tecnologia no Campo</h3>
+                <p>
+                    A agricultura moderna é movida por dados. Nesta área, a automação de maquinários, o monitoramento por sensores IoT 
+                    (Internet das Coisas) e o uso de inteligência artificial para previsão climática e análise de solo mostram como a tecnologia 
+                    evita o desperdício de água e insumos, elevando a produtividade com o mínimo de impacto ambiental.
+                </p>
+            </article>
+
+            <article>
+                <h3>Conexão entre Campo e Cidade</h3>
+                <p>
+                    A tecnologia encurta distâncias e fortalece a integração entre os produtores rurais e os consumidores urbanos. 
+                    Por meio de plataformas de e-commerce direto, rastreabilidade de alimentos via redes seguras e aplicativos de logística inteligente, 
+                    garantimos que alimentos saudáveis cheguem à mesa da cidade de forma rápida, justa e transparente.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer id="sobre-nos">
+        <h3>Sobre o Projeto Agrinho 2026</h3>
+        <p>
+            Este site foi desenvolvido como parte das atividades do Agrinho 2026 da SEED-PR, promovendo a 
+            interdisciplinaridade entre o desenvolvimento de software e a sustentabilidade no agronegócio.
+        </p>
+
+        <div>
+            <h4>Créditos dos Desenvolvedores:</h4>
+            <ul>
+                <li>Estudante Desenvolvedor 1 - Turma de Programação</li>
+                <li>Estudante Desenvolvedor 2 - Turma de Programação</li>
+            </ul>
+        </div>
+
+        <div id="contato">
+            <h4>Contato e Redes Sociais:</h4>
+            <p>E-mail: <a href="mailto:contato@escola.pr.gov.br">contato@escola.pr.gov.br</a></p>
+            <ul>
+                <li><a href="https://github.com" target="_blank">GitHub do Projeto</a></li>
+                <li><a href="https://instagram.com" target="_blank">Instagram da Escola</a></li>
+                <li><a href="https://linkedin.com" target="_blank">LinkedIn dos Desenvolvedores</a></li>
+            </ul>
+        </div>
+        
+        <p><small>&copy; 2026 SEED-PR / Projeto Agrinho. Todos os direitos reservados.</small></p>
+    </footer>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Tecnologia e Sustentabilidade</title>
+    <style>
+        /* ==========================================================================
+           1. VARIÁVEIS DE CORES E CONFIGURAÇÕES GERAIS (Paleta Azul Claro & Neutros)
+           ========================================================================== */
+        :root {
+            --primary: #2b7cb6;        /* Azul claro principal, adaptado para contraste e acessibilidade */
+            --primary-light: #e6f2fa;  /* Fundo muito suave derivado do azul claro */
+            --primary-dark: #1b4e73;   /* Tom mais escuro para links e destaques fortes */
+            --accent: #27ae60;         /* Verde desaturado representando o Agro e Meio Ambiente */
+            --text-main: #2c3e50;      /* Cinza escuro para excelente legibilidade, evitando o preto puro */
+            --text-muted: #5a6c7d;     /* Cinza médio para informações secundárias */
+            --bg-body: #fafcfd;        /* Branco com um toque gélido de azul, visual limpo e minimalista */
+            --bg-card: #ffffff;        /* Fundo dos cards puro para destacar do fundo */
+            --border-color: #d1e2ed;   /* Bordas sutis integradas à paleta */
+            
+            --font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+            --transition: all 0.3s ease;
+            --max-width: 1100px;
+        }
+
+        /* RESET BÁSICO */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px; /* Base estável */
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding-top: 70px; /* Evita que o menu fixo cubra o conteúdo */
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--primary-dark);
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--primary-dark);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* ==========================================================================
+           2. MENU DE NAVEGAÇÃO (FIXO E RESPONSIVO)
+           ========================================================================== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(5px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+        }
+
+        nav {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 20px;
+            height: 70px;
+            display: table; /* Layout estrutural para simular alinhamento vertical sem flexbox */
+            width: 100%;
+        }
+
+        .nav-container {
+            display: table-cell;
+            vertical-align: middle;
+        }
+
+        .logo-placeholder {
+            float: left;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--primary);
+        }
+
+        .logo-placeholder span {
+            color: var(--accent);
+        }
+
+        nav ul {
+            float: right;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 8px 0;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-main);
+            position: relative;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+
+        /* Efeito de linha sutil ao passar o mouse */
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        /* AUXILIAR PARA LIMPAR FLOATS */
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+
+        /* ==========================================================================
+           3. SEÇÃO DE DESTAQUE (BANNER PRINCIPAL)
+           ========================================================================== */
+        #inicio {
+            max-width: var(--max-width);
+            margin: 40px auto;
+            padding: 60px 20px;
+            text-align: center;
+            background-color: var(--primary-light);
+            border-radius: 16px;
+            border: 1px solid rgba(43, 124, 182, 0.1);
+        }
+
+        #inicio h1 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent);
+            margin-bottom: 12px;
+        }
+
+        #inicio h2 {
+            font-size: 2.2rem;
+            max-width: 850px;
+            margin: 0 auto 24px auto;
+            color: var(--primary-dark);
+            font-weight: 800;
+        }
+
+        #inicio p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 780px;
+            margin: 0 auto;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: radial-gradient(circle, var(--border-color) 0%, rgba(255,255,255,0) 70%);
+            margin: 40px 0;
+        }
+
+        /* ==========================================================================
+           4. SEÇÃO DE CONTEÚDOS (CARDS ALINHADOS)
+           ========================================================================== */
+        #conteudos {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        #conteudos h2 {
+            text-align: center;
+            font-size: 1.75rem;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 12px;
+        }
+
+        /* Linha decorativa abaixo do título */
+        #conteudos h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--primary);
+            border-radius: 2px;
+        }
+
+        .cards-wrapper {
+            margin: 0 -15px;
+        }
+
+        .card-column {
+            float: left;
+            width: 33.333%;
+            padding: 0 15px;
+        }
+
+        article {
+            background-color: var(--bg-card);
+            padding: 35px 30px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 20px rgba(164, 192, 212, 0.08);
+            transition: var(--transition);
+            min-height: 340px; /* Alinhamento uniforme das bases */
+        }
+
+        article:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(43, 124, 182, 0.12);
+            border-color: rgba(43, 124, 182, 0.3);
+        }
+
+        /* Traço decorativo superior interno de cada card */
+        article::before {
+            content: '';
+            display: block;
+            width: 36px;
+            height: 4px;
+            background-color: var(--primary);
+            margin-bottom: 20px;
+            border-radius: 2px;
+        }
+
+        /* Alternância sutil de cores nos detalhes superiores dos cards */
+        .card-column:nth-child(2) article::before {
+            background-color: var(--accent);
+        }
+        .card-column:nth-child(3) article::before {
+            background-color: var(--primary-dark);
+        }
+
+        article h3 {
+            font-size: 1.3rem;
+            margin-bottom: 16px;
+        }
+
+        article p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            text-align: justify;
+        }
+
+        /* ==========================================================================
+           5. SEÇÃO FINAL (RODAPÉ)
+           ========================================================================== */
+        footer {
+            background-color: #ffffff;
+            border-top: 1px solid var(--border-color);
+            margin-top: 80px;
+            padding: 60px 20px 20px 20px;
+        }
+
+        .footer-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        .footer-top {
+            margin-bottom: 40px;
+        }
+
+        .footer-col {
+            float: left;
+            width: 33.333%;
+            padding-right: 30px;
+        }
+
+        footer h3, footer h4 {
+            color: var(--primary-dark);
+            margin-bottom: 16px;
+        }
+
+        footer h3 {
+            font-size: 1.25rem;
+        }
+
+        footer h4 {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        footer p, footer ul li {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+        }
+
+        footer ul li a {
+            color: var(--text-muted);
+            display: inline-block;
+            padding: 2px 0;
+        }
+
+        footer ul li a:hover {
+            color: var(--primary);
+            padding-left: 4px;
+        }
+
+        .copyright {
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* ==========================================================================
+           6. RESPONSIVIDADE (MEDIA QUERIES)
+           ========================================================================== */
+        
+        /* Tablets e Telas Intermediárias (Até 900px) */
+        @media screen and (max-width: 900px) {
+            #inicio h2 {
+                font-size: 1.8rem;
+            }
+            
+            .card-column {
+                width: 50%;
+                margin-bottom: 30px;
+            }
+            
+            .card-column:last-child {
+                width: 100%;
+            }
+            
+            article {
+                min-height: auto;
+            }
+
+            .footer-col {
+                width: 50%;
+                margin-bottom: 30px;
+            }
+            
+            .footer-col:last-child {
+                width: 100%;
+            }
+        }
+
+        /* Smartphones e Telas Pequenas (Até 600px) */
+        @media screen and (max-width: 600px) {
+            body {
+                padding-top: 120px; /* Compensação do menu empilhado */
+            }
+
+            nav {
+                height: auto;
+                padding: 15px 20px;
+                text-align: center;
+            }
+
+            .logo-placeholder {
+                float: none;
+                display: block;
+                margin-bottom: 12px;
+            }
+
+            nav ul {
+                float: none;
+                display: block;
+            }
+
+            nav ul li {
+                margin: 0 10px;
+            }
+
+            #inicio {
+                padding: 40px 15px;
+                margin: 20px auto;
+            }
+
+            #inicio h2 {
+                font-size: 1.5rem;
+            }
+
+            #inicio p {
+                font-size: 1rem;
+            }
+
+            .card-column {
+                width: 100%;
+            }
+
+            .footer-col {
+                width: 100%;
+                padding-right: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="clearfix">
+            <div class="nav-container">
+                <div class="logo-placeholder">Agrinho<span>2026</span></div>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#conteudos">Conteúdos</a></li>
+                    <li><a href="#sobre-nos">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h1>Agrinho 2026</h1>
+            <h2>Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente</h2>
+            <p>
+                Bem-vindo ao portal de inovação! Aqui, estudantes do Ensino Médio da área de Programação 
+                exploram como as linhas de código podem transformar a realidade. A tecnologia e a programação 
+                são as ferramentas fundamentais para construir soluções inovadoras, otimizar recursos e 
+                garantir a qualidade de vida da população, unindo a força da produção agrícola à preservação 
+                do meio ambiente.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="conteudos">
+            <h2>Nossos Eixos de Inovação</h2>
+            
+            <div class="cards-wrapper clearfix">
+                <div class="card-column">
+                    <article>
+                        <h3>Programação e Inovação</h3>
+                        <p>
+                            A programação vai muito além de criar softwares; ela é a chave para resolver problemas complexos do cotidiano. 
+                            Através do desenvolvimento de algoritmos inteligentes, aplicativos e sistemas engenhosos, programadores conseguem 
+                            analisar cenários reais, automatizar tarefas repetitivas e criar ferramentas que geram impacto social e ambiental positivo.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="card-column">
+                    <article>
+                        <h3>Tecnologia no Campo</h3>
+                        <p>
+                            A agricultura moderna é movida por dados. Nesta área, a automação de maquinários, o monitoramento por sensores IoT 
+                            (Internet das Coisas) e o uso de inteligência artificial para previsão climática e análise de solo mostram como a tecnologia 
+                            evita o desperdício de água e insumos, elevando a produtividade com o mínimo de impacto ambiental.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="card-column">
+                    <article>
+                        <h3>Conexão entre Campo e Cidade</h3>
+                        <p>
+                            A tecnologia encurta distâncias e fortalece a integração entre os produtores rurais e os consumidores urbanos. 
+                            Por meio de plataformas de e-commerce direto, rastreabilidade de alimentos via redes seguras e aplicativos de logística inteligente, 
+                            garantimos que alimentos saudáveis cheguem à mesa da cidade de forma rápida, justa e transparente.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer id="sobre-nos">
+        <div class="footer-container clearfix">
+            <div class="footer-col">
+                <h3>Sobre o Projeto Agrinho 2026</h3>
+                <p>
+                    Este site foi desenvolvido como parte das atividades do Agrinho 2026 da SEED-PR, promovendo a 
+                    interdisciplinaridade entre o desenvolvimento de software e a sustentabilidade no agronegócio.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Créditos dos Desenvolvedores</h4>
+                <ul>
+                    <li>Estudante Desenvolvedor 1 - Turma de Programação</li>
+                    <li>Estudante Desenvolvedor 2 - Turma de Programação</li>
+                </ul>
+            </div>
+
+            <div class="footer-col" id="contato">
+                <h4>Contato e Redes Sociais</h4>
+                <p>E-mail: <a href="mailto:contato@escola.pr.gov.br">contato@escola.pr.gov.br</a></p>
+                <ul>
+                    <li><a href="https://github.com" target="_blank">GitHub do Projeto</a></li>
+                    <li><a href="https://instagram.com" target="_blank">Instagram da Escola</a></li>
+                    <li><a href="https://linkedin.com" target="_blank">LinkedIn dos Desenvolvedores</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p><small>&copy; 2026 SEED-PR / Projeto Agrinho. Todos os direitos reservados.</small></p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Tecnologia e Sustentabilidade</title>
+    <style>
+        /* ==========================================================================
+           1. VARIÁVEIS DE CORES E CONFIGURAÇÕES GERAIS (Paleta Azul Claro & Neutros)
+           ========================================================================== */
+        :root {
+            --primary: #2b7cb6;        /* Azul claro principal */
+            --primary-light: #e6f2fa;  /* Fundo muito suave derivado do azul claro */
+            --primary-dark: #1b4e73;   /* Tom mais escuro para links e destaques fortes */
+            --accent: #27ae60;         /* Verde representando o Agro e Meio Ambiente */
+            --text-main: #2c3e50;      /* Cinza escuro para excelente legibilidade */
+            --text-muted: #5a6c7d;     /* Cinza médio para informações secundárias */
+            --bg-body: #fafcfd;        /* Branco com um toque gélido de azul */
+            --bg-card: #ffffff;        /* Fundo dos cards puro */
+            --border-color: #d1e2ed;   /* Bordas sutis integradas à paleta */
+            
+            --font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+            --transition: all 0.3s ease;
+            --max-width: 1100px;
+        }
+
+        /* RESET BÁSICO */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding-top: 70px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--primary-dark);
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--primary-dark);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* BOTÃO INTERATIVO */
+        .btn-primary {
+            display: inline-block;
+            background-color: var(--primary);
+            color: #ffffff;
+            padding: 12px 28px;
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 24px;
+            transition: var(--transition);
+            box-shadow: 0 4px 14px rgba(43, 124, 182, 0.2);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(43, 124, 182, 0.3);
+        }
+
+        /* ==========================================================================
+           2. MENU DE NAVEGAÇÃO
+           ========================================================================== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(5px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+        }
+
+        nav {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 20px;
+            height: 70px;
+            display: table;
+            width: 100%;
+        }
+
+        .nav-container {
+            display: table-cell;
+            vertical-align: middle;
+        }
+
+        .logo-placeholder {
+            float: left;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--primary);
+        }
+
+        .logo-placeholder span {
+            color: var(--accent);
+        }
+
+        nav ul {
+            float: right;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 8px 0;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-main);
+            position: relative;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+
+        /* ==========================================================================
+           3. SEÇÃO DE DESTAQUE (BANNER PRINCIPAL)
+           ========================================================================== */
+        #inicio {
+            max-width: var(--max-width);
+            margin: 40px auto;
+            padding: 60px 20px;
+            text-align: center;
+            background-color: var(--primary-light);
+            border-radius: 16px;
+            border: 1px solid rgba(43, 124, 182, 0.1);
+        }
+
+        #inicio h1 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent);
+            margin-bottom: 12px;
+        }
+
+        #inicio h2 {
+            font-size: 2.2rem;
+            max-width: 850px;
+            margin: 0 auto 24px auto;
+            color: var(--primary-dark);
+            font-weight: 800;
+        }
+
+        #inicio p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 780px;
+            margin: 0 auto;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: radial-gradient(circle, var(--border-color) 0%, rgba(255,255,255,0) 70%);
+            margin: 40px 0;
+        }
+
+        /* ==========================================================================
+           4. SEÇÃO DE CONTEÚDOS (CARDS)
+           ========================================================================== */
+        #conteudos {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        #conteudos h2 {
+            text-align: center;
+            font-size: 1.75rem;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 12px;
+        }
+
+        #conteudos h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--primary);
+            border-radius: 2px;
+        }
+
+        .cards-wrapper {
+            margin: 0 -15px;
+        }
+
+        .card-column {
+            float: left;
+            width: 33.333%;
+            padding: 0 15px;
+        }
+
+        article {
+            background-color: var(--bg-card);
+            padding: 35px 30px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 20px rgba(164, 192, 212, 0.08);
+            transition: var(--transition);
+            min-height: 340px;
+        }
+
+        article:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(43, 124, 182, 0.12);
+            border-color: rgba(43, 124, 182, 0.3);
+        }
+
+        article::before {
+            content: '';
+            display: block;
+            width: 36px;
+            height: 4px;
+            background-color: var(--primary);
+            margin-bottom: 20px;
+            border-radius: 2px;
+        }
+
+        .card-column:nth-child(2) article::before {
+            background-color: var(--accent);
+        }
+        .card-column:nth-child(3) article::before {
+            background-color: var(--primary-dark);
+        }
+
+        article h3 {
+            font-size: 1.3rem;
+            margin-bottom: 16px;
+        }
+
+        article p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            text-align: justify;
+        }
+
+        /* ==========================================================================
+           5. CAIXA DE DIÁLOGO MODERNA (MODAL)
+           ========================================================================== */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(27, 78, 115, 0.4); /* Fundo escurecido usando azul-escuro transparente */
+            backdrop-filter: blur(4px);
+            z-index: 2000;
+            display: none; /* Escondido por padrão */
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .modal-container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -45%);
+            background-color: var(--bg-card);
+            width: 90%;
+            max-width: 420px;
+            padding: 40px 30px;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 10px 40px rgba(27, 78, 115, 0.15);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        /* Ícone de Confirmação em CSS Puro */
+        .modal-icon {
+            width: 64px;
+            height: 64px;
+            background-color: var(--primary-light);
+            border-radius: 50%;
+            margin: 0 auto 20px auto;
+            position: relative;
+        }
+
+        /* Simulação do Checkmark (Vzinho) */
+        .modal-icon::after {
+            content: '';
+            position: absolute;
+            left: 26px;
+            top: 14px;
+            width: 12px;
+            height: 24px;
+            border: solid var(--primary);
+            border-width: 0 4px 4px 0;
+            transform: rotate(45deg);
+        }
+
+        .modal-container h3 {
+            font-size: 1.4rem;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+        }
+
+        .modal-container p {
+            font-size: 1rem;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        /* Botão OK do Modal */
+        .btn-modal {
+            background-color: var(--primary);
+            color: #ffffff;
+            border: none;
+            padding: 10px 35px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+        }
+
+        .btn-modal:hover {
+            background-color: var(--primary-dark);
+        }
+
+        /* Classes de ativação disparadas via JS */
+        .modal-overlay.active {
+            display: block;
+            opacity: 1;
+        }
+
+        .modal-overlay.active .modal-container {
+            transform: translate(-50%, -50%);
+        }
+
+        /* ==========================================================================
+           6. SEÇÃO FINAL (RODAPÉ)
+           ========================================================================== */
+        footer {
+            background-color: #ffffff;
+            border-top: 1px solid var(--border-color);
+            margin-top: 80px;
+            padding: 60px 20px 20px 20px;
+        }
+
+        .footer-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        .footer-col {
+            float: left;
+            width: 33.333%;
+            padding-right: 30px;
+        }
+
+        footer h3, footer h4 {
+            color: var(--primary-dark);
+            margin-bottom: 16px;
+        }
+
+        footer h3 {
+            font-size: 1.25rem;
+        }
+
+        footer h4 {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        footer p, footer ul li {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+        }
+
+        footer ul li a {
+            color: var(--text-muted);
+            display: inline-block;
+            padding: 2px 0;
+        }
+
+        footer ul li a:hover {
+            color: var(--primary);
+            padding-left: 4px;
+        }
+
+        .copyright {
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* ==========================================================================
+           7. RESPONSIVIDADE (MEDIA QUERIES)
+           ========================================================================== */
+        @media screen and (max-width: 900px) {
+            #inicio h2 { font-size: 1.8rem; }
+            .card-column { width: 50%; margin-bottom: 30px; }
+            .card-column:last-child { width: 100%; }
+            article { min-height: auto; }
+            .footer-col { width: 50%; margin-bottom: 30px; }
+            .footer-col:last-child { width: 100%; }
+        }
+
+        @media screen and (max-width: 600px) {
+            body { padding-top: 120px; }
+            nav { height: auto; padding: 15px 20px; text-align: center; }
+            .logo-placeholder { float: none; display: block; margin-bottom: 12px; }
+            nav ul { float: none; display: block; }
+            nav ul li { margin: 0 10px; }
+            #inicio { padding: 40px 15px; margin: 20px auto; }
+            #inicio h2 { font-size: 1.5rem; }
+            #inicio p { font-size: 1rem; }
+            .card-column { width: 100%; }
+            .footer-col { width: 100%; padding-right: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="clearfix">
+            <div class="nav-container">
+                <div class="logo-placeholder">Agrinho<span>2026</span></div>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#conteudos">Conteúdos</a></li>
+                    <li><a href="#sobre-nos">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h1>Agrinho 2026</h1>
+            <h2>Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente</h2>
+            <p>
+                Bem-vindo ao portal de inovação! Aqui, estudantes do Ensino Médio da área de Programação 
+                exploram como as linhas de código podem transformar a realidade. A tecnologia e a programação 
+                são as ferramentas fundamentais para construir soluções inovadoras, otimizar recursos e 
+                garantir a qualidade de vida da população, unindo a força da produção agrícola à preservação 
+                do meio ambiente.
+            </p>
+            <button class="btn-primary" id="btnServicos">Conheça nossos serviços</button>
+        </section>
+
+        <hr>
+
+        <section id="conteudos">
+            <h2>Nossos Eixos de Inovação</h2>
+            
+            <div class="cards-wrapper clearfix">
+                <div class="card-column">
+                    <article>
+                        <h3>Programação e Inovação</h3>
+                        <p>
+                            A programação vai muito além de criar softwares; ela é a chave para resolver problemas complexos do cotidiano. 
+                            Através do desenvolvimento de algoritmos inteligentes, aplicativos e sistemas engenhosos, programadores conseguem 
+                            analisar cenários reais, automatizar tarefas repetitivas e criar ferramentas que geram impacto social e ambiental positivo.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="card-column">
+                    <article>
+                        <h3>Tecnologia no Campo</h3>
+                        <p>
+                            A agricultura moderna é movida por dados. Nesta área, a automação de maquinários, o monitoramento por sensores IoT 
+                            (Internet das Coisas) e o uso de inteligência artificial para previsão climática e análise de solo mostram como a tecnologia 
+                            evita o desperdício de água e insumos, elevando a produtividade com o mínimo de impacto ambiental.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="card-column">
+                    <article>
+                        <h3>Conexão entre Campo e Cidade</h3>
+                        <p>
+                            A tecnologia encurta distâncias e fortalece a integração entre os produtores rurais e os consumidores urbanos. 
+                            Por meio de plataformas de e-commerce direto, rastreabilidade de alimentos via redes seguras e aplicativos de logística inteligente, 
+                            garantimos que alimentos saudáveis cheguem à mesa da cidade de forma rápida, justa e transparente.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay" id="modalServicos">
+        <div class="modal-container">
+            <div class="modal-icon"></div>
+            <h3>Solicitação Recebida!</h3>
+            <p>Sua solicitação já está em andamento. Nossa equipe de desenvolvimento está processando os dados.</p>
+            <button class="btn-modal" id="btnFecharModal">OK</button>
+        </div>
+    </div>
+
+    <hr>
+
+    <footer id="sobre-nos">
+        <div class="footer-container clearfix">
+            <div class="footer-col">
+                <h3>Sobre o Projeto Agrinho 2026</h3>
+                <p>
+                    Este site foi desenvolvido como parte das atividades do Agrinho 2026 da SEED-PR, promovendo a 
+                    interdisciplinaridade entre o desenvolvimento de software e a sustentabilidade no agronegócio.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Créditos dos Desenvolvedores</h4>
+                <ul>
+                    <li>Estudante Desenvolvedor 1 - Turma de Programação</li>
+                    <li>Estudante Desenvolvedor 2 - Turma de Programação</li>
+                </ul>
+            </div>
+
+            <div class="footer-col" id="contato">
+                <h4>Contato e Redes Sociais</h4>
+                <p>E-mail: <a href="mailto:contato@escola.pr.gov.br">contato@escola.pr.gov.br</a></p>
+                <ul>
+                    <li><a href="https://github.com" target="_blank">GitHub do Projeto</a></li>
+                    <li><a href="https://instagram.com" target="_blank">Instagram da Escola</a></li>
+                    <li><a href="https://linkedin.com" target="_blank">LinkedIn dos Desenvolvedores</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p><small>&copy; 2026 SEED-PR / Projeto Agrinho. Todos os direitos reservados.</small></p>
+        </div>
+    </footer>
+
+    <script>
+        // Seleção dos elementos do DOM
+        const btnServicos = document.getElementById('btnServicos');
+        const modalServicos = document.getElementById('modalServicos');
+        const btnFecharModal = document.getElementById('btnFecharModal');
+
+        // Função para abrir o modal
+        function abrirModal() {
+            modalServicos.classList.add('active');
+            // Remove o scroll da página de fundo quando o modal estiver aberto
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Função para fechar o modal
+        function fecharModal() {
+            modalServicos.classList.remove('active');
+            // Restaura o scroll da página
+            document.body.style.overflow = '';
+        }
+
+        // Ouvintes de Eventos (Event Listeners)
+        btnServicos.addEventListener('click', abrirModal);
+        btnFecharModal.addEventListener('click', fecharModal);
+
+        // Fecha o modal caso o usuário clique fora da caixa de diálogo (na área escurecida)
+        modalServicos.addEventListener('click', function(evento) {
+            if (evento.target === modalServicos) {
+                fecharModal();
+            }
+        });
+    </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - SEED-PR</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        /* Customizações para refinar o tema com base no Azul Claro */
+        :root {
+            --bs-primary: #2b7cb6;
+            --bs-primary-hover: #1b4e73;
+            --bg-light-custom: #f4f9fc;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            color: #2c3e50;
+            background-color: #fafcfd;
+        }
+
+        /* Ajuste do Carrossel para não cortar o conteúdo e manter boa proporção */
+        .carousel-item {
+            height: 550px;
+            min-height: 350px;
+            background: no-repeat center center;
+            background-size: cover;
+        }
+
+        /* Película escura sobre as imagens do carrossel para garantir contraste do texto */
+        .carousel-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7));
+        }
+
+        .carousel-caption {
+            z-index: 2;
+            bottom: 3rem;
+        }
+
+        /* Efeito de elevação nos cards */
+        .custom-card {
+            border: 1px solid #d1e2ed;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(164, 192, 212, 0.1);
+        }
+
+        .custom-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(43, 124, 182, 0.15);
+            border-color: rgba(43, 124, 182, 0.3);
+        }
+
+        /* Customização dos ícones decorativos dos cards */
+        .icon-box {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Botão customizado com a paleta escolhida */
+        .btn-custom-primary {
+            background-color: var(--bs-primary);
+            color: white;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-custom-primary:hover {
+            background-color: var(--bs-primary-hover);
+            color: white;
+        }
+
+        /* Ajustes responsivos finos */
+        @media (max-width: 768px) {
+            .carousel-item { height: 400px; }
+            .carousel-caption h2 { font-size: 1.5rem; }
+            .carousel-caption p { font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="sticky-top bg-white border-bottom shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-light container py-3">
+            <a class="navbar-brand fw-bold text-dark fs-4" href="#">
+                <span style="color: var(--bs-primary);">Agrinho</span><span class="text-success">2026</span>
+            </a>
+            <button class="navbar-expand-lg navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-2 text-center mt-3 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link text-dark fw-medium" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark fw-medium" href="#conteudos">Eixos de Inovação</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark fw-medium" href="#sobre-nos">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-primary btn-sm px-3 ms-lg-2" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="inicio">
+        <section id="carouselExampleCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            
+            <div class="carousel-inner">
+                <div class="carousel-item active" style="background-image: url('https://images.unsplash.com/photo-1560493676-04071c5f467b?q=80&w=1200&auto=format&fit=crop');">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-caption d-block container text-start text-sm-center max-width">
+                        <span class="badge bg-success mb-3 px-3 py-2 text-uppercase tracking-wider">Agrinho 2026 / SEED-PR</span>
+                        <h2 class="display-5 fw-bold text-white mb-3">Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente</h2>
+                        <p class="lead text-white-50 mx-auto" style="max-width: 800px;">A tecnologia e a programação são as ferramentas fundamentais para construir soluções inovadoras que garantem o desenvolvimento sustentável no campo e na cidade.</p>
+                        <button class="btn btn-custom-primary btn-lg mt-3 px-4 py-2" data-bs-toggle="modal" data-bs-target="#modalServicos">
+                            <i class="bi bi-rocket-takeoff text-white me-2"></i> Conheça nossos serviços
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?q=80&w=1200&auto=format&fit=crop');">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-caption d-block container text-start text-sm-center">
+                        <span class="badge bg-primary mb-3 px-3 py-2 text-uppercase">Transformação Digital</span>
+                        <h2 class="display-5 fw-bold text-white mb-3">O Futuro Escreve-se com Código</h2>
+                        <p class="lead text-white-50 mx-auto" style="max-width: 800px;">Estudantes do Ensino Médio criando soluções reais de software para otimizar recursos naturais e urbanos.</p>
+                        <a href="#conteudos" class="btn btn-light btn-lg mt-3 px-4 py-2">Explorar Projetos</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1530605663936-749c6dd33625?q=80&w=1200&auto=format&fit=crop');">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-caption d-block container text-start text-sm-center">
+                        <span class="badge bg-warning text-dark mb-3 px-3 py-2 text-uppercase">Sustentabilidade Integrada</span>
+                        <h2 class="display-5 fw-bold text-white mb-3">Conectando o Campo à Mesa Urbana</h2>
+                        <p class="lead text-white-50 mx-auto" style="max-width: 800px;">Sistemas inteligentes diminuindo distâncias, reduzindo desperdícios e fortalecendo a segurança alimentar.</p>
+                        <a href="#conteudos" class="btn btn-success btn-lg mt-3 px-4 py-2">Ver Cadeia Conectada</a>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Próximo</span>
+            </button>
+        </section>
+
+        <section id="conteudos" class="container py-5 my-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold position-relative d-inline-block pb-3">Nossos Eixos de Inovação</h2>
+                <p class="text-muted mt-2">Como a tecnologia atua como pilar de equilíbrio no ecossistema produtivo</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <article class="card h-100 p-4 custom-card bg-white">
+                        <div class="icon-box bg-info-subtle text-info">
+                            <i class="bi bi-code-slash"></i>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3 text-dark">Programação e Inovação</h3>
+                        <p class="text-muted text-justify mb-0">
+                            A programação vai muito além de criar softwares; ela é a chave para resolver problemas complexos do cotidiano. Através do desenvolvimento de algoritmos inteligentes, aplicativos e sistemas engenhosos, programadores conseguem analisar cenários reais, automatizar tarefas repetitivas e criar ferramentas de impacto social e ambiental positivo.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-4">
+                    <article class="card h-100 p-4 custom-card bg-white">
+                        <div class="icon-box bg-success-subtle text-success">
+                            <i class="bi bi-cpu"></i>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3 text-dark">Tecnologia no Campo</h3>
+                        <p class="text-muted text-justify mb-0">
+                            A agricultura moderna é movida por dados. Nesta área, a automação de maquinários, o monitoramento por sensores IoT (Internet das Coisas) e o uso de inteligência artificial para previsão climática e análise de solo mostram como a tecnologia evita o desperdício de água e insumos, elevando a produtividade de forma limpa.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-4">
+                    <article class="card h-100 p-4 custom-card bg-white">
+                        <div class="icon-box bg-primary-subtle text-primary">
+                            <i class="bi bi-buildings"></i>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3 text-dark">Conexão entre Campo e Cidade</h3>
+                        <p class="text-muted text-justify mb-0">
+                            A tecnologia encurta distâncias e fortalece a integração entre os produtores rurais e os consumidores urbanos. Por meio de plataformas de e-commerce direto, rastreabilidade de alimentos e aplicativos de logística inteligente, garantimos que alimentos saudáveis cheguem de forma rápida, justa e transparente.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="modalServicos" tabindex="-1" aria-labelledby="modalServicosLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow rounded-4 p-3">
+                <div class="modal-body text-center">
+                    <div class="mx-auto mb-3 bg-primary-subtle rounded-circle d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                        <i class="bi bi-check2-circle text-primary fs-1"></i>
+                    </div>
+                    <h4 class="fw-bold mb-2 text-dark" id="modalServicosLabel">Solicitação Recebida!</h4>
+                    <p class="text-muted mb-4">Sua solicitação já está em andamento. Nossa equipe de desenvolvimento do Ensino Médio está processando as informações de forma ágil.</p>
+                    <button type="button" class="btn btn-custom-primary w-100 py-2 rounded-3" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="sobre-nos" class="bg-white border-top pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="h5 fw-bold text-dark mb-3">Sobre o Projeto Agrinho 2026</h3>
+                    <p class="text-muted small">
+                        Este site foi desenvolvido de forma responsiva como parte integrante das atividades pedagógicas do Agrinho 2026 da SEED-PR, integrando o desenvolvimento de software profissional à sustentabilidade no agronegócio.
+                    </p>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="h6 fw-bold text-uppercase text-secondary tracking-wider mb-3">Créditos dos Desenvolvedores</h4>
+                    <ul class="list-unstyled text-muted small">
+                        <li class="mb-2"><i class="bi bi-person me-2 text-primary"></i>Estudante Desenvolvedor 1 - Turma de Programação</li>
+                        <li class="mb-2"><i class="bi bi-person me-2 text-primary"></i>Estudante Desenvolvedor 2 - Turma de Programação</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-10" id="contato">
+                    <h4 class="h6 fw-bold text-uppercase text-secondary tracking-wider mb-3">Contato e Redes Sociais</h4>
+                    <p class="text-muted small mb-3">
+                        <i class="bi bi-envelope me-2 text-primary"></i>E-mail: <a href="mailto:contato@escola.pr.gov.br" class="text-decoration-none">contato@escola.pr.gov.br</a>
+                    </p>
+                    <div class="d-flex gap-2">
+                        <a href="https://github.com" target="_blank" class="btn btn-light btn-sm border text-secondary" title="GitHub"><i class="bi bi-github fs-5"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="btn btn-light btn-sm border text-danger" title="Instagram"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="btn btn-light btn-sm border text-primary" title="LinkedIn"><i class="bi bi-linkedin fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-top pt-3 mt-4 text-center text-muted">
+                <p class="mb-0 small">&copy; 2026 SEED-PR / Projeto Agrinho. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
